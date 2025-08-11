@@ -1,0 +1,555 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		946FE4C72E49ADD1003D730B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 946FE4B12E49ADCF003D730B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 946FE4B82E49ADD0003D730B;
+			remoteInfo = Test9PaySdk;
+		};
+		946FE4D12E49ADD2003D730B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 946FE4B12E49ADCF003D730B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 946FE4B82E49ADD0003D730B;
+			remoteInfo = Test9PaySdk;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		946FE4B92E49ADD0003D730B /* Test9PaySdk.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Test9PaySdk.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		946FE4C62E49ADD1003D730B /* Test9PaySdkTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Test9PaySdkTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		946FE4D02E49ADD2003D730B /* Test9PaySdkUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Test9PaySdkUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		946FE4BB2E49ADD0003D730B /* Test9PaySdk */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Test9PaySdk;
+			sourceTree = "<group>";
+		};
+		946FE4C92E49ADD2003D730B /* Test9PaySdkTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Test9PaySdkTests;
+			sourceTree = "<group>";
+		};
+		946FE4D32E49ADD2003D730B /* Test9PaySdkUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Test9PaySdkUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		946FE4B62E49ADD0003D730B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		946FE4C32E49ADD1003D730B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		946FE4CD2E49ADD2003D730B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		946FE4B02E49ADCF003D730B = {
+			isa = PBXGroup;
+			children = (
+				946FE4BB2E49ADD0003D730B /* Test9PaySdk */,
+				946FE4C92E49ADD2003D730B /* Test9PaySdkTests */,
+				946FE4D32E49ADD2003D730B /* Test9PaySdkUITests */,
+				946FE4BA2E49ADD0003D730B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		946FE4BA2E49ADD0003D730B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				946FE4B92E49ADD0003D730B /* Test9PaySdk.app */,
+				946FE4C62E49ADD1003D730B /* Test9PaySdkTests.xctest */,
+				946FE4D02E49ADD2003D730B /* Test9PaySdkUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		946FE4B82E49ADD0003D730B /* Test9PaySdk */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 946FE4DA2E49ADD2003D730B /* Build configuration list for PBXNativeTarget "Test9PaySdk" */;
+			buildPhases = (
+				946FE4B52E49ADD0003D730B /* Sources */,
+				946FE4B62E49ADD0003D730B /* Frameworks */,
+				946FE4B72E49ADD0003D730B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				946FE4BB2E49ADD0003D730B /* Test9PaySdk */,
+			);
+			name = Test9PaySdk;
+			packageProductDependencies = (
+			);
+			productName = Test9PaySdk;
+			productReference = 946FE4B92E49ADD0003D730B /* Test9PaySdk.app */;
+			productType = "com.apple.product-type.application";
+		};
+		946FE4C52E49ADD1003D730B /* Test9PaySdkTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 946FE4DD2E49ADD2003D730B /* Build configuration list for PBXNativeTarget "Test9PaySdkTests" */;
+			buildPhases = (
+				946FE4C22E49ADD1003D730B /* Sources */,
+				946FE4C32E49ADD1003D730B /* Frameworks */,
+				946FE4C42E49ADD1003D730B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				946FE4C82E49ADD1003D730B /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				946FE4C92E49ADD2003D730B /* Test9PaySdkTests */,
+			);
+			name = Test9PaySdkTests;
+			packageProductDependencies = (
+			);
+			productName = Test9PaySdkTests;
+			productReference = 946FE4C62E49ADD1003D730B /* Test9PaySdkTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		946FE4CF2E49ADD2003D730B /* Test9PaySdkUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 946FE4E02E49ADD2003D730B /* Build configuration list for PBXNativeTarget "Test9PaySdkUITests" */;
+			buildPhases = (
+				946FE4CC2E49ADD2003D730B /* Sources */,
+				946FE4CD2E49ADD2003D730B /* Frameworks */,
+				946FE4CE2E49ADD2003D730B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				946FE4D22E49ADD2003D730B /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				946FE4D32E49ADD2003D730B /* Test9PaySdkUITests */,
+			);
+			name = Test9PaySdkUITests;
+			packageProductDependencies = (
+			);
+			productName = Test9PaySdkUITests;
+			productReference = 946FE4D02E49ADD2003D730B /* Test9PaySdkUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		946FE4B12E49ADCF003D730B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					946FE4B82E49ADD0003D730B = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					946FE4C52E49ADD1003D730B = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 946FE4B82E49ADD0003D730B;
+					};
+					946FE4CF2E49ADD2003D730B = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 946FE4B82E49ADD0003D730B;
+					};
+				};
+			};
+			buildConfigurationList = 946FE4B42E49ADCF003D730B /* Build configuration list for PBXProject "Test9PaySdk" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 946FE4B02E49ADCF003D730B;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 946FE4BA2E49ADD0003D730B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				946FE4B82E49ADD0003D730B /* Test9PaySdk */,
+				946FE4C52E49ADD1003D730B /* Test9PaySdkTests */,
+				946FE4CF2E49ADD2003D730B /* Test9PaySdkUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		946FE4B72E49ADD0003D730B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		946FE4C42E49ADD1003D730B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		946FE4CE2E49ADD2003D730B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		946FE4B52E49ADD0003D730B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		946FE4C22E49ADD1003D730B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		946FE4CC2E49ADD2003D730B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		946FE4C82E49ADD1003D730B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 946FE4B82E49ADD0003D730B /* Test9PaySdk */;
+			targetProxy = 946FE4C72E49ADD1003D730B /* PBXContainerItemProxy */;
+		};
+		946FE4D22E49ADD2003D730B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 946FE4B82E49ADD0003D730B /* Test9PaySdk */;
+			targetProxy = 946FE4D12E49ADD2003D730B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		946FE4D82E49ADD2003D730B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		946FE4D92E49ADD2003D730B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		946FE4DB2E49ADD2003D730B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.test.9pay.sdk.Test9PaySdk;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		946FE4DC2E49ADD2003D730B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.test.9pay.sdk.Test9PaySdk;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		946FE4DE2E49ADD2003D730B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.test.9pay.sdk.Test9PaySdkTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Test9PaySdk.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Test9PaySdk";
+			};
+			name = Debug;
+		};
+		946FE4DF2E49ADD2003D730B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.test.9pay.sdk.Test9PaySdkTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Test9PaySdk.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Test9PaySdk";
+			};
+			name = Release;
+		};
+		946FE4E12E49ADD2003D730B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.test.9pay.sdk.Test9PaySdkUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Test9PaySdk;
+			};
+			name = Debug;
+		};
+		946FE4E22E49ADD2003D730B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.test.9pay.sdk.Test9PaySdkUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Test9PaySdk;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		946FE4B42E49ADCF003D730B /* Build configuration list for PBXProject "Test9PaySdk" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				946FE4D82E49ADD2003D730B /* Debug */,
+				946FE4D92E49ADD2003D730B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		946FE4DA2E49ADD2003D730B /* Build configuration list for PBXNativeTarget "Test9PaySdk" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				946FE4DB2E49ADD2003D730B /* Debug */,
+				946FE4DC2E49ADD2003D730B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		946FE4DD2E49ADD2003D730B /* Build configuration list for PBXNativeTarget "Test9PaySdkTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				946FE4DE2E49ADD2003D730B /* Debug */,
+				946FE4DF2E49ADD2003D730B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		946FE4E02E49ADD2003D730B /* Build configuration list for PBXNativeTarget "Test9PaySdkUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				946FE4E12E49ADD2003D730B /* Debug */,
+				946FE4E22E49ADD2003D730B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 946FE4B12E49ADCF003D730B /* Project object */;
+}

@@ -6,6 +6,12 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		28490EE3D570666C5DA7CDE0 /* Pods_Test9PaySdk.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C217203BAF5BAB42E4536604 /* Pods_Test9PaySdk.framework */; };
+		5DD6F3F697A4EF6125A81250 /* Pods_Test9PaySdk_Test9PaySdkUITests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 872576FDA3438489CFF0C0E6 /* Pods_Test9PaySdk_Test9PaySdkUITests.framework */; };
+		C05B4C55A5C2B21752C9EC2E /* Pods_Test9PaySdkTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 932AD51DC97E3BD547519676 /* Pods_Test9PaySdkTests.framework */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		946FE4C72E49ADD1003D730B /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -24,24 +30,39 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		3CB62BDFBF7AC15D25F8E5CF /* Pods-Test9PaySdkTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Test9PaySdkTests.release.xcconfig"; path = "Target Support Files/Pods-Test9PaySdkTests/Pods-Test9PaySdkTests.release.xcconfig"; sourceTree = "<group>"; };
+		74A4C9ADDA465BB4CCE4210B /* Pods-Test9PaySdkTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Test9PaySdkTests.debug.xcconfig"; path = "Target Support Files/Pods-Test9PaySdkTests/Pods-Test9PaySdkTests.debug.xcconfig"; sourceTree = "<group>"; };
+		872576FDA3438489CFF0C0E6 /* Pods_Test9PaySdk_Test9PaySdkUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Test9PaySdk_Test9PaySdkUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		932AD51DC97E3BD547519676 /* Pods_Test9PaySdkTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Test9PaySdkTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		946FE4B92E49ADD0003D730B /* Test9PaySdk.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Test9PaySdk.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		946FE4C62E49ADD1003D730B /* Test9PaySdkTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Test9PaySdkTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		946FE4D02E49ADD2003D730B /* Test9PaySdkUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Test9PaySdkUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A3EC67E3510EBA1538C98015 /* Pods-Test9PaySdk-Test9PaySdkUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Test9PaySdk-Test9PaySdkUITests.release.xcconfig"; path = "Target Support Files/Pods-Test9PaySdk-Test9PaySdkUITests/Pods-Test9PaySdk-Test9PaySdkUITests.release.xcconfig"; sourceTree = "<group>"; };
+		BF43BF69CDB968AA7132CDCD /* Pods-Test9PaySdk.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Test9PaySdk.debug.xcconfig"; path = "Target Support Files/Pods-Test9PaySdk/Pods-Test9PaySdk.debug.xcconfig"; sourceTree = "<group>"; };
+		C1A338D7DE832FC76D6805AC /* Pods-Test9PaySdk.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Test9PaySdk.release.xcconfig"; path = "Target Support Files/Pods-Test9PaySdk/Pods-Test9PaySdk.release.xcconfig"; sourceTree = "<group>"; };
+		C217203BAF5BAB42E4536604 /* Pods_Test9PaySdk.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Test9PaySdk.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		C71F281D7D379D4054EAD902 /* Pods-Test9PaySdk-Test9PaySdkUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Test9PaySdk-Test9PaySdkUITests.debug.xcconfig"; path = "Target Support Files/Pods-Test9PaySdk-Test9PaySdkUITests/Pods-Test9PaySdk-Test9PaySdkUITests.debug.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		946FE4BB2E49ADD0003D730B /* Test9PaySdk */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+			);
 			path = Test9PaySdk;
 			sourceTree = "<group>";
 		};
 		946FE4C92E49ADD2003D730B /* Test9PaySdkTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+			);
 			path = Test9PaySdkTests;
 			sourceTree = "<group>";
 		};
 		946FE4D32E49ADD2003D730B /* Test9PaySdkUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+			);
 			path = Test9PaySdkUITests;
 			sourceTree = "<group>";
 		};
@@ -52,6 +73,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				28490EE3D570666C5DA7CDE0 /* Pods_Test9PaySdk.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -59,6 +81,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				C05B4C55A5C2B21752C9EC2E /* Pods_Test9PaySdkTests.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -66,12 +89,36 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				5DD6F3F697A4EF6125A81250 /* Pods_Test9PaySdk_Test9PaySdkUITests.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		1B2A9DD0AC296233C611EB24 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				BF43BF69CDB968AA7132CDCD /* Pods-Test9PaySdk.debug.xcconfig */,
+				C1A338D7DE832FC76D6805AC /* Pods-Test9PaySdk.release.xcconfig */,
+				C71F281D7D379D4054EAD902 /* Pods-Test9PaySdk-Test9PaySdkUITests.debug.xcconfig */,
+				A3EC67E3510EBA1538C98015 /* Pods-Test9PaySdk-Test9PaySdkUITests.release.xcconfig */,
+				74A4C9ADDA465BB4CCE4210B /* Pods-Test9PaySdkTests.debug.xcconfig */,
+				3CB62BDFBF7AC15D25F8E5CF /* Pods-Test9PaySdkTests.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		5A4BF61B4890F3CB6191B4B8 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				C217203BAF5BAB42E4536604 /* Pods_Test9PaySdk.framework */,
+				872576FDA3438489CFF0C0E6 /* Pods_Test9PaySdk_Test9PaySdkUITests.framework */,
+				932AD51DC97E3BD547519676 /* Pods_Test9PaySdkTests.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		946FE4B02E49ADCF003D730B = {
 			isa = PBXGroup;
 			children = (
@@ -79,6 +126,8 @@
 				946FE4C92E49ADD2003D730B /* Test9PaySdkTests */,
 				946FE4D32E49ADD2003D730B /* Test9PaySdkUITests */,
 				946FE4BA2E49ADD0003D730B /* Products */,
+				1B2A9DD0AC296233C611EB24 /* Pods */,
+				5A4BF61B4890F3CB6191B4B8 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -99,9 +148,12 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 946FE4DA2E49ADD2003D730B /* Build configuration list for PBXNativeTarget "Test9PaySdk" */;
 			buildPhases = (
+				207E6686BF18BB9726C9705D /* [CP] Check Pods Manifest.lock */,
 				946FE4B52E49ADD0003D730B /* Sources */,
 				946FE4B62E49ADD0003D730B /* Frameworks */,
 				946FE4B72E49ADD0003D730B /* Resources */,
+				716532D8E1DB9B2983837494 /* [CP] Embed Pods Frameworks */,
+				F379E56EF549EEC6D8B89BF4 /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
@@ -111,8 +163,6 @@
 				946FE4BB2E49ADD0003D730B /* Test9PaySdk */,
 			);
 			name = Test9PaySdk;
-			packageProductDependencies = (
-			);
 			productName = Test9PaySdk;
 			productReference = 946FE4B92E49ADD0003D730B /* Test9PaySdk.app */;
 			productType = "com.apple.product-type.application";
@@ -121,6 +171,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 946FE4DD2E49ADD2003D730B /* Build configuration list for PBXNativeTarget "Test9PaySdkTests" */;
 			buildPhases = (
+				9B3B98E68A832A888AAD6DE4 /* [CP] Check Pods Manifest.lock */,
 				946FE4C22E49ADD1003D730B /* Sources */,
 				946FE4C32E49ADD1003D730B /* Frameworks */,
 				946FE4C42E49ADD1003D730B /* Resources */,
@@ -134,8 +185,6 @@
 				946FE4C92E49ADD2003D730B /* Test9PaySdkTests */,
 			);
 			name = Test9PaySdkTests;
-			packageProductDependencies = (
-			);
 			productName = Test9PaySdkTests;
 			productReference = 946FE4C62E49ADD1003D730B /* Test9PaySdkTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
@@ -144,9 +193,12 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 946FE4E02E49ADD2003D730B /* Build configuration list for PBXNativeTarget "Test9PaySdkUITests" */;
 			buildPhases = (
+				33A7B5947E43E90DDECEC587 /* [CP] Check Pods Manifest.lock */,
 				946FE4CC2E49ADD2003D730B /* Sources */,
 				946FE4CD2E49ADD2003D730B /* Frameworks */,
 				946FE4CE2E49ADD2003D730B /* Resources */,
+				B104AE21A529257970F6C647 /* [CP] Embed Pods Frameworks */,
+				4E67DE97C3D0467D7114B132 /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
@@ -157,8 +209,6 @@
 				946FE4D32E49ADD2003D730B /* Test9PaySdkUITests */,
 			);
 			name = Test9PaySdkUITests;
-			packageProductDependencies = (
-			);
 			productName = Test9PaySdkUITests;
 			productReference = 946FE4D02E49ADD2003D730B /* Test9PaySdkUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
@@ -230,6 +280,143 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		207E6686BF18BB9726C9705D /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Test9PaySdk-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		33A7B5947E43E90DDECEC587 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Test9PaySdk-Test9PaySdkUITests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		4E67DE97C3D0467D7114B132 /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Test9PaySdk-Test9PaySdkUITests/Pods-Test9PaySdk-Test9PaySdkUITests-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Test9PaySdk-Test9PaySdkUITests/Pods-Test9PaySdk-Test9PaySdkUITests-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Test9PaySdk-Test9PaySdkUITests/Pods-Test9PaySdk-Test9PaySdkUITests-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		716532D8E1DB9B2983837494 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Test9PaySdk/Pods-Test9PaySdk-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Test9PaySdk/Pods-Test9PaySdk-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Test9PaySdk/Pods-Test9PaySdk-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		9B3B98E68A832A888AAD6DE4 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Test9PaySdkTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		B104AE21A529257970F6C647 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Test9PaySdk-Test9PaySdkUITests/Pods-Test9PaySdk-Test9PaySdkUITests-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Test9PaySdk-Test9PaySdkUITests/Pods-Test9PaySdk-Test9PaySdkUITests-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Test9PaySdk-Test9PaySdkUITests/Pods-Test9PaySdk-Test9PaySdkUITests-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		F379E56EF549EEC6D8B89BF4 /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Test9PaySdk/Pods-Test9PaySdk-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Test9PaySdk/Pods-Test9PaySdk-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Test9PaySdk/Pods-Test9PaySdk-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		946FE4B52E49ADD0003D730B /* Sources */ = {
@@ -390,12 +577,14 @@
 		};
 		946FE4DB2E49ADD2003D730B /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = BF43BF69CDB968AA7132CDCD /* Pods-Test9PaySdk.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -417,12 +606,14 @@
 		};
 		946FE4DC2E49ADD2003D730B /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = C1A338D7DE832FC76D6805AC /* Pods-Test9PaySdk.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -444,6 +635,7 @@
 		};
 		946FE4DE2E49ADD2003D730B /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 74A4C9ADDA465BB4CCE4210B /* Pods-Test9PaySdkTests.debug.xcconfig */;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
@@ -462,6 +654,7 @@
 		};
 		946FE4DF2E49ADD2003D730B /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3CB62BDFBF7AC15D25F8E5CF /* Pods-Test9PaySdkTests.release.xcconfig */;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
@@ -480,6 +673,7 @@
 		};
 		946FE4E12E49ADD2003D730B /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = C71F281D7D379D4054EAD902 /* Pods-Test9PaySdk-Test9PaySdkUITests.debug.xcconfig */;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
@@ -496,6 +690,7 @@
 		};
 		946FE4E22E49ADD2003D730B /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = A3EC67E3510EBA1538C98015 /* Pods-Test9PaySdk-Test9PaySdkUITests.release.xcconfig */;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;

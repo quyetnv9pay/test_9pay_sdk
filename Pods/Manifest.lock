@@ -1,0 +1,84 @@
+PODS:
+  - CryptoSwift (1.6.0)
+  - HyperKYC (0.38.1):
+    - HyperKYC/Core (= 0.38.1)
+  - HyperKYC/Core (0.38.1):
+    - HyperSnapSDK (= 4.30.1)
+    - "MaterialComponents/TextControls+OutlinedTextAreas"
+    - "MaterialComponents/TextControls+OutlinedTextFields"
+  - HyperSnapSDK (4.30.1):
+    - HyperSnapSDK/Core (= 4.30.1)
+  - HyperSnapSDK/Core (4.30.1)
+  - KeychainAccess (4.2.2)
+  - lottie-ios (3.5.0)
+  - MaterialComponents/AnimationTiming (124.2.0)
+  - MaterialComponents/Availability (124.2.0)
+  - MaterialComponents/private/Math (124.2.0)
+  - "MaterialComponents/private/TextControlsPrivate+BaseStyle (124.2.0)":
+    - MaterialComponents/AnimationTiming
+    - MaterialComponents/private/Math
+    - "MaterialComponents/private/TextControlsPrivate+Shared"
+  - "MaterialComponents/private/TextControlsPrivate+OutlinedStyle (124.2.0)":
+    - MaterialComponents/AnimationTiming
+    - MaterialComponents/Availability
+    - MaterialComponents/private/Math
+    - "MaterialComponents/private/TextControlsPrivate+Shared"
+  - "MaterialComponents/private/TextControlsPrivate+Shared (124.2.0)":
+    - MaterialComponents/AnimationTiming
+    - MaterialComponents/private/Math
+    - "MaterialComponents/TextControls+Enums"
+  - "MaterialComponents/private/TextControlsPrivate+TextFields (124.2.0)":
+    - MaterialComponents/private/Math
+    - "MaterialComponents/private/TextControlsPrivate+Shared"
+  - "MaterialComponents/TextControls+BaseTextAreas (124.2.0)":
+    - "MaterialComponents/private/TextControlsPrivate+BaseStyle"
+    - "MaterialComponents/private/TextControlsPrivate+Shared"
+    - MDFInternationalization
+  - "MaterialComponents/TextControls+BaseTextFields (124.2.0)":
+    - "MaterialComponents/private/TextControlsPrivate+BaseStyle"
+    - "MaterialComponents/private/TextControlsPrivate+Shared"
+    - "MaterialComponents/private/TextControlsPrivate+TextFields"
+    - MDFInternationalization
+  - "MaterialComponents/TextControls+Enums (124.2.0)"
+  - "MaterialComponents/TextControls+OutlinedTextAreas (124.2.0)":
+    - MaterialComponents/Availability
+    - "MaterialComponents/private/TextControlsPrivate+OutlinedStyle"
+    - "MaterialComponents/TextControls+BaseTextAreas"
+  - "MaterialComponents/TextControls+OutlinedTextFields (124.2.0)":
+    - MaterialComponents/Availability
+    - "MaterialComponents/private/TextControlsPrivate+OutlinedStyle"
+    - "MaterialComponents/TextControls+BaseTextFields"
+  - MDFInternationalization (3.0.0)
+  - NPayFrameworkMC (3.1.6):
+    - CryptoSwift (~> 1.6.0)
+    - HyperKYC (~> 0.38.0)
+    - KeychainAccess
+    - lottie-ios (< 4.0)
+
+DEPENDENCIES:
+  - NPayFrameworkMC (~> 3.1.6)
+
+SPEC REPOS:
+  trunk:
+    - CryptoSwift
+    - HyperKYC
+    - HyperSnapSDK
+    - KeychainAccess
+    - lottie-ios
+    - MaterialComponents
+    - MDFInternationalization
+    - NPayFrameworkMC
+
+SPEC CHECKSUMS:
+  CryptoSwift: 562f8eceb40e80796fffc668b0cad9313284cfa6
+  HyperKYC: 4cbeb25c07397029da62be4458bd6337b25b3e67
+  HyperSnapSDK: 2bd74b09f832641259df3387232321d7428c6a97
+  KeychainAccess: c0c4f7f38f6fc7bbe58f5702e25f7bd2f65abf51
+  lottie-ios: c55158d67d0629a260625cc2ded2052b829e3c3e
+  MaterialComponents: 1a9b2d9d45b1601ae544de85089adc4c464306d4
+  MDFInternationalization: d697c55307816222a55685c4ccb1044ffb030c12
+  NPayFrameworkMC: 55670c8c4174e843798f2b009fab7b80d54fbe0b
+
+PODFILE CHECKSUM: 5410fab800fd7223e82f3d453c419da331fa5880
+
+COCOAPODS: 1.16.2
